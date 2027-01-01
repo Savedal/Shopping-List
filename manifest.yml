@@ -5,7 +5,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Savedal/Shopping-List.git
-    commit_sha: d3e8011776a275ebb663fec3a8d739d202f9d623
+    commit_sha: ff3d515f69e8ace78da24db87b0d49a777dd7635
 short_description: Tickable shopping list from an editable SD card file
 description: "@README.md"
 changelog: "@CHANGELOG.md"
